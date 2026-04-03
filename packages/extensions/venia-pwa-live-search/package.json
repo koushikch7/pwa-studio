@@ -18,7 +18,7 @@
     "@magento/storefront-search-as-you-type": "~1.0.4",
     "@magento/venia-ui": "~11.5.0",
     "currency-symbol-map": "^5.1.0",
-    "lodash": "^4.17.21"
+    "lodash": "^4.18.1"
   },
   "peerDependencies": {
     "react": "^17.0.2"
